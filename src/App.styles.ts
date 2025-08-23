@@ -19,4 +19,5 @@ export const Header = styled.div `
     text-align: center;
     border-bottom: 1px solid #444;
     padding-bottom: 20px;
+    font-size: 40px;;
 `
